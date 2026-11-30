@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -48,8 +49,35 @@ iframe{
 
 .description{
     width:90%;
-    margin:auto;
+    margin:20px auto 0;
     line-height:1.8;
+}
+
+.description p{
+    margin:8px 0;
+}
+
+/* 分析結果リンク */
+.discussion-link{
+    margin-top:80px;
+    margin-bottom:60px;
+    text-align:center;
+}
+
+.discussion-link a{
+    display:inline-block;
+    background:#333;
+    color:white;
+    text-decoration:none;
+    padding:15px 35px;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.discussion-link a:hover{
+    background:#555;
 }
 
 </style>
@@ -79,8 +107,7 @@ iframe{
 <iframe src="ドイツ_2015_2025_diff_map.html"></iframe>
 
 <div class="description">
-関西圏や富士山周辺への訪問が拡大しており、主要観光地を広域的に周遊する傾向がみられる。
-代表国としてドイツを掲載した。
+<p>代表国：ドイツ</p>
 </div>
 
 </div>
@@ -98,9 +125,7 @@ iframe{
 <iframe src="米国_2015_2025_diff_map.html"></iframe>
 
 <div class="description">
-大阪府、京都府、東京都に加え、広島県の訪問率増加が特徴的である。
-ゴールデンルートに加え地方都市への周遊傾向がみられる。
-代表国として米国を掲載した。
+<p>代表国：米国</p>
 </div>
 
 </div>
@@ -118,8 +143,7 @@ iframe{
 <iframe src="韓国_2015_2025_diff_map.html"></iframe>
 
 <div class="description">
-全体的に減少傾向がみられる。
-代表国として韓国を掲載した。
+<p>代表国：韓国</p>
 </div>
 
 </div>
@@ -137,16 +161,15 @@ iframe{
 <iframe src="ロシア_2015_2025_diff_map.html"></iframe>
 
 <div class="description">
-大阪府および京都府の訪問率増加が特に大きく、
-関西圏への集中傾向がみられた。
-ロシアのみで構成される単独クラスタである。
+<p>代表国：ロシア</p>
+<p>ロシアのみで構成されるクラスタである。</p>
+</div>
 
 </div>
-<div style="
-margin-top:80px;
-margin-bottom:60px;
-text-align:center;
-">
+
+<!-- 分析結果へのリンク -->
+
+<div class="discussion-link">
 
 <h2>クラスタ分析から読み取れること</h2>
 
@@ -156,25 +179,15 @@ color:#666;
 line-height:1.8;
 margin-bottom:30px;
 ">
-
-クラスタ分析の結果から読み取れることをまとめた。
-
+各クラスタの代表国における訪問率の変化や、分析全体から読み取れる傾向をまとめた。
 </p>
 
-<a href="discussion.html" style="
-display:inline-block;
-background:#333;
-color:white;
-text-decoration:none;
-padding:15px 35px;
-border-radius:10px;
-font-size:18px;
-font-weight:bold;
-transition:0.3s;
-">
+<a href="discussion.html">
 分析結果を見る →
 </a>
+
 </div>
-</div>
+
 </body>
 </html>
+
