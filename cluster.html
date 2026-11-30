@@ -3,6 +3,7 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>クラスタ分析</title>
 
 <style>
@@ -12,6 +13,8 @@ body{
     margin:0;
     text-align:center;
     background:#f8f8f8;
+    color:#333;
+    line-height:1.8;
 }
 
 /* 戻るボタン */
@@ -24,6 +27,34 @@ body{
     color:white;
     text-decoration:none;
     border-radius:5px;
+    z-index:10;
+}
+
+/* ヘッダー */
+.page-header{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:70px 20px;
+    margin-bottom:30px;
+}
+
+.page-header h1{
+    margin:0 0 15px;
+    font-size:36px;
+}
+
+.page-header p{
+    margin:0;
+    font-size:18px;
+    color:white;
+}
+
+/* 分析概要 */
+.intro{
+    width:90%;
+    margin:30px auto;
+    font-size:18px;
 }
 
 /* クラスタ枠 */
@@ -34,6 +65,7 @@ body{
     border-radius:10px;
     padding:20px;
     box-shadow:0 0 8px rgba(0,0,0,0.1);
+    box-sizing:border-box;
 }
 
 iframe{
@@ -51,10 +83,6 @@ iframe{
     width:90%;
     margin:20px auto 0;
     line-height:1.8;
-}
-
-.description p{
-    margin:8px 0;
 }
 
 /* 分析結果リンク */
@@ -80,6 +108,40 @@ iframe{
     background:#555;
 }
 
+/* スマートフォン対応 */
+@media(max-width:768px){
+
+    .page-header{
+        padding:70px 20px 50px;
+    }
+
+    .page-header h1{
+        font-size:28px;
+    }
+
+    .page-header p{
+        font-size:16px;
+    }
+
+    .intro{
+        font-size:16px;
+    }
+
+    .cluster-box{
+        width:95%;
+        padding:15px;
+    }
+
+    iframe{
+        height:400px;
+    }
+
+    .country-list{
+        font-size:15px;
+    }
+
+}
+
 </style>
 </head>
 
@@ -87,12 +149,23 @@ iframe{
 
 <a href="index.html" class="back-button">← トップ</a>
 
-<h1>クラスタ分析（2015→2025）</h1>
+<!-- ヘッダー -->
 
-<p>
+<header class="page-header">
+
+<h1>クラスタ分析</h1>
+
+<p>2015年から2025年までの訪問率の変化</p>
+
+</header>
+
+<!-- 分析概要 -->
+
+<p class="intro">
 本分析では、2015年から2025年までの10年間における訪問率の変化を用いてクラスタリングを行った。
 長期的な観光行動の変化傾向を把握することを目的としている。
 </p>
+
 
 <!-- クラスタ0 -->
 
@@ -112,6 +185,7 @@ iframe{
 
 </div>
 
+
 <!-- クラスタ1 -->
 
 <div class="cluster-box">
@@ -129,6 +203,7 @@ iframe{
 </div>
 
 </div>
+
 
 <!-- クラスタ2 -->
 
@@ -148,6 +223,7 @@ iframe{
 
 </div>
 
+
 <!-- クラスタ3 -->
 
 <div class="cluster-box">
@@ -166,6 +242,7 @@ iframe{
 </div>
 
 </div>
+
 
 <!-- 分析結果へのリンク -->
 
@@ -190,4 +267,3 @@ margin-bottom:30px;
 
 </body>
 </html>
-
