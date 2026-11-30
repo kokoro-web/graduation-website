@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -25,20 +26,23 @@ body{
     color:white;
     text-decoration:none;
     border-radius:5px;
+    z-index:10;
 }
 
 /* ヘッダー */
-header{
+.page-header{
+    background:#333;
+    color:white;
     text-align:center;
-    padding:60px 20px 30px;
+    padding:40px;
 }
 
-header h1{
-    margin-bottom:10px;
+.page-header h1{
+    margin-top:0;
 }
 
-header p{
-    color:#666;
+.page-header p{
+    color:white;
 }
 
 /* コンテンツ */
@@ -69,6 +73,7 @@ header p{
     padding:25px;
     border-radius:10px;
     box-shadow:0 0 8px rgba(0,0,0,0.08);
+    box-sizing:border-box;
 }
 
 .cluster-card h2{
@@ -127,6 +132,7 @@ header p{
     border-radius:10px;
     font-size:18px;
     font-weight:bold;
+    transition:0.3s;
 }
 
 .back-section a:hover{
@@ -136,12 +142,24 @@ header p{
 /* スマートフォン対応 */
 @media(max-width:768px){
 
-    .cluster-grid{
-        grid-template-columns:1fr;
+    .page-header{
+        padding:70px 20px 50px;
     }
 
-    header{
-        padding-top:70px;
+    .page-header h1{
+        font-size:28px;
+    }
+
+    .page-header p{
+        font-size:16px;
+    }
+
+    .container{
+        width:95%;
+    }
+
+    .cluster-grid{
+        grid-template-columns:1fr;
     }
 
     .cluster-card,
@@ -159,13 +177,16 @@ header p{
 
 <a href="cluster.html" class="back-button">← クラスタ分析へ</a>
 
-<header>
+<!-- ヘッダー -->
+
+<header class="page-header">
 
 <h1>分析から分かったこと</h1>
 
 <p>クラスタ分析および都道府県別訪問率の変化</p>
 
 </header>
+
 
 <div class="container">
 
@@ -188,6 +209,7 @@ header p{
 <!-- 各クラスタの特徴 -->
 
 <div class="cluster-grid">
+
 
 <!-- Cluster 0 -->
 
