@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="ja">
 
 <head>
 
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
 <title>差分分析</title>
 
@@ -19,6 +21,7 @@ body{
     background:#f5f5f5;
 }
 
+/* 戻るボタン */
 .back-button{
     position:absolute;
     top:15px;
@@ -30,27 +33,37 @@ body{
     border-radius:5px;
 }
 
+.back-button:hover{
+    background:#666;
+}
+
+/* ヘッダー */
 header{
     background:#333;
     color:white;
     padding:30px;
 }
 
+/* 操作欄 */
 .control-box{
     width:90%;
+    max-width:1400px;
     margin:20px auto;
     background:white;
     padding:20px;
     border-radius:10px;
     box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    box-sizing:border-box;
 }
 
+/* セレクト */
 select{
     padding:8px;
     margin:10px;
     font-size:16px;
 }
 
+/* ボタン */
 button{
     padding:8px 15px;
     margin:10px;
@@ -66,12 +79,14 @@ button:hover{
     background:#555;
 }
 
+/* 結果タイトル */
 #resultTitle{
     font-size:22px;
     font-weight:bold;
     margin:25px;
 }
 
+/* 地図 */
 #map{
     width:95%;
     height:650px;
@@ -80,8 +95,10 @@ button:hover{
     background:white;
 }
 
+/* 凡例 */
 .legend{
     width:800px;
+    max-width:100%;
     margin:20px auto;
     background:white;
     border:1px solid black;
@@ -89,15 +106,19 @@ button:hover{
     padding:10px;
     text-align:center;
     box-sizing:border-box;
+    line-height:2;
 }
 
+/* 説明 */
 .explanation{
     width:80%;
+    max-width:1200px;
     margin:40px auto;
     background:#fff;
     padding:20px;
     border-radius:10px;
     box-shadow:0 2px 8px rgba(0,0,0,0.1);
+    box-sizing:border-box;
 }
 
 .explanation h2{
@@ -109,6 +130,7 @@ button:hover{
     line-height:1.8;
 }
 
+/* リンク */
 .analysis-link{
     display:inline-block;
     margin:20px;
@@ -121,6 +143,106 @@ button:hover{
 
 .analysis-link:hover{
     background:#555;
+}
+
+/* スマートフォン対応 */
+@media(max-width:600px){
+
+    /* ヘッダー */
+    header{
+        padding:65px 20px 25px;
+    }
+
+    header h1{
+        font-size:26px;
+    }
+
+    header p{
+        font-size:14px;
+        line-height:1.8;
+    }
+
+    /* 戻るボタン */
+    .back-button{
+        top:10px;
+        left:10px;
+        padding:7px 12px;
+        font-size:13px;
+    }
+
+    /* 操作欄 */
+    .control-box{
+        width:92%;
+        padding:15px;
+        margin:15px auto;
+    }
+
+    .control-box h1{
+        font-size:23px;
+    }
+
+    .control-box p{
+        font-size:14px;
+        line-height:1.8;
+    }
+
+    select{
+        max-width:100%;
+        padding:8px;
+        margin:5px;
+        font-size:15px;
+    }
+
+    button{
+        padding:10px 20px;
+        font-size:15px;
+    }
+
+    /* 結果タイトル */
+    #resultTitle{
+        font-size:18px;
+        margin:20px 5px;
+        line-height:1.6;
+    }
+
+    /* 地図 */
+    #map{
+        width:100%;
+        height:450px;
+        margin:15px auto;
+    }
+
+    /* 凡例 */
+    .legend{
+        width:100%;
+        font-size:12px;
+        padding:8px;
+        line-height:2.2;
+    }
+
+    /* 説明 */
+    .explanation{
+        width:92%;
+        padding:20px;
+        margin:25px auto;
+    }
+
+    .explanation h2{
+        font-size:22px;
+    }
+
+    .explanation p{
+        font-size:14px;
+        line-height:1.8;
+    }
+
+    /* リンク */
+    .analysis-link{
+        margin:10px;
+        padding:12px 20px;
+        font-size:15px;
+    }
+
 }
 
 </style>
