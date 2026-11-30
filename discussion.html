@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>分析から分かったこと</title>
 
+<!-- 国旗表示用ライブラリ -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icons/7.6.0/css/flag-icons.min.css">
+
 <style>
 
 body{
@@ -82,10 +85,13 @@ body{
 }
 
 /* 国旗 */
-.flag{
-    font-size:35px;
+.cluster-flag{
+    display:inline-block;
+    width:40px;
+    height:27px;
+    margin-left:12px;
     vertical-align:middle;
-    margin-left:10px;
+    border-radius:3px;
 }
 
 .representative{
@@ -221,7 +227,10 @@ body{
 
 <section class="cluster-card">
 
-<h2>クラスタ0 <span class="flag">🇩🇪</span></h2>
+<h2>
+クラスタ0
+<span class="fi fi-de cluster-flag"></span>
+</h2>
 
 <div class="representative">
 代表国：ドイツ
@@ -250,7 +259,10 @@ body{
 
 <section class="cluster-card">
 
-<h2>クラスタ1 <span class="flag">🇺🇸</span></h2>
+<h2>
+クラスタ1
+<span class="fi fi-us cluster-flag"></span>
+</h2>
 
 <div class="representative">
 代表国：米国
@@ -279,7 +291,10 @@ body{
 
 <section class="cluster-card">
 
-<h2>クラスタ2 <span class="flag">🇰🇷</span></h2>
+<h2>
+クラスタ2
+<span class="fi fi-kr cluster-flag"></span>
+</h2>
 
 <div class="representative">
 代表国：韓国
@@ -302,7 +317,10 @@ body{
 
 <section class="cluster-card">
 
-<h2>クラスタ3 <span class="flag">🇷🇺</span></h2>
+<h2>
+クラスタ3
+<span class="fi fi-ru cluster-flag"></span>
+</h2>
 
 <div class="representative">
 代表国：ロシア
